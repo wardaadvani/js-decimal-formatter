@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Pro Decimal Formatter</title>
+    <link rel="stylesheet" href="./style.css">
+</head>
+<body>
+
+    <h2>Pro Decimal Formatter</h2>
+
+    <input type="number" id="numberInput" placeholder="Enter number">
+    <br>
+
+    <input type="number" id="decimalInput" placeholder="Decimal places (max 6)">
+    <br>
+
+    <select id="mode">
+        <option value="round">Round</option>
+        <option value="truncate">Truncate</option>
+    </select>
+
+    <select id="currency">
+        <option value="none">No Currency</option>
+        <option value="pkr">PKR</option>
+    </select>
+
+    <br>
+    <button id="darkBtn">Toggle Dark Mode</button>
+
+    <div id="result"></div>
+
+    <script src="script.js"></script>
+</body>
+</html>

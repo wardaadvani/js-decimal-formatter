@@ -1,0 +1,32 @@
+body {
+    font-family: Arial;
+    text-align: center;
+    margin-top: 60px;
+    transition: 0.3s;
+}
+
+.dark {
+    background-color: #121212;
+    color: white;
+}
+
+input, select {
+    padding: 8px;
+    margin: 5px;
+    width: 200px;
+}
+
+#result {
+    font-size: 24px;
+    margin-top: 20px;
+    font-weight: bold;
+}
+
+.error {
+    color: red;
+}
+
+button {
+    padding: 6px 10px;
+    cursor: pointer;
+}
